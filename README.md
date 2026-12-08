@@ -22,19 +22,12 @@
 
 А так же работа в Figma, Miro, VS Code, Pixel Perfect и не только.
 
-![Топ языков](https://github-readme-stats.vercel.app/api/top-langs/?username=PolliSun&layout=compact&theme=radical)
-
 ---
 ## 📫 Как связаться со мной
-- [Telegram](https://t.me/NikaZero0)
+- [Telegram](https://t.me/P0lli_Sun)
 - [Email](mailto:wdvrgnyjio6@gmail.com)
 
 ---
 ### 🧙‍♂️ В мире программирования каждый может стать волшебником, если найдет свой магический кодекс и пройдет обучение. 
-
-
-#### Спасибо, что заглянули в мой профиль! Не забудьте подписаться и поставить звезду ⭐️ моим репозиториям.
-
-![Статистика GitHub](https://github-readme-stats.vercel.app/api?username=PolliSun&show_icons=true&theme=radical)
 
 ![График активности](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=PolliSun&theme=radical)
